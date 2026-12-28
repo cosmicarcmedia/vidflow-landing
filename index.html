@@ -163,7 +163,6 @@
   </script>
 
   <!-- ── Performance hints ────────────────────────────────────────── -->
-  <link rel="dns-prefetch" href="https://script.google.com" />
 
   <!-- ── Fonts ─────────────────────────────────────────────────────── -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -2664,8 +2663,8 @@
       animated.forEach((el) => io.observe(el));
     })();
 
-    // Google Apps Script web-app URL behind the contact form. See apps-script.gs.
-    const CONTACT_ENDPOINT = "https://script.google.com/macros/s/AKfycbxg5aQqeDnaTjmbW48gD9p9zpEvuNeZWM6Dmx-hsIAxF9ueHbhoWtG7I9v2EYmqPbbn/exec";
+    // The app emails contact messages to the owner. See server/_core/contactRoute.ts in podflow.
+    const CONTACT_ENDPOINT = "https://app.vidflow.io/api/contact";
 
     // ── Contact form ──────────────────────────────────────────────────────
     (function () {
@@ -2679,12 +2678,12 @@
         btn.disabled = true;
         btn.textContent = 'Sending…';
         try {
-          await fetch(CONTACT_ENDPOINT, {
+          const res = await fetch(CONTACT_ENDPOINT, {
             method: 'POST',
-            mode: 'no-cors',
-            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-            body: JSON.stringify({ ...data, source: 'vidflow.io-contact' }),
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(data),
           });
+          if (!res.ok) throw new Error('not sent');
           form.style.display = 'none';
           success.classList.add('visible');
         } catch {
