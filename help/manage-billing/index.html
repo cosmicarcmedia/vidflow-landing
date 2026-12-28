@@ -90,7 +90,7 @@
     </nav>
     <article class="article-body">
       <h1>Manage your subscription</h1>
-      <p class="article-updated">Updated October 1, 2026</p>
+      <p class="article-updated">Updated December 28, 2026</p>
       <p>Everything billing-related lives on one page in the app, including current pricing for every plan. Reach for this page to start a plan, switch plans, update payment details, cancel, or request a refund.</p>
 <h2 id="how-it-works"><a class="heading-anchor" href="#how-it-works" aria-label="Link to this section">#</a>How it works</h2>
 <p>Vidflow does not run its own billing ledger, Stripe is the system of record for your card, invoices, and subscription state. When you start a trial or switch plans, Vidflow talks to Stripe to create or update the subscription, then a webhook syncs the result (plan, status, trial end date, brand space count) back into your account so the app always reflects what Stripe actually has on file. Because of that sync, changes made in the Stripe portal (canceling, updating a card) show up back in Vidflow automatically, no separate step needed.</p>
@@ -116,7 +116,7 @@
 <p>After those 14 days, fees are non-refundable, and there are no prorated refunds for cancellations except where the law requires them.</p>
 <h2 id="troubleshooting"><a class="heading-anchor" href="#troubleshooting" aria-label="Link to this section">#</a>Troubleshooting</h2>
 <p><strong>I switched plans but the page still shows the old plan.</strong> The Billing page refetches automatically after a successful switch or checkout return; if it still looks stale, refresh the page. If it persists more than a few minutes, contact support@vidflow.io, the Stripe sync may have failed silently.</p>
-<p><strong>Manage billing button is missing.</strong> That button only appears once you have an active Stripe customer record, which happens the first time you start a trial or paid plan. On the Free plan with no billing history yet, there is nothing to manage.</p>
+<p><strong>Manage billing button is missing.</strong> That button only appears once you have an active Stripe customer record, which happens the first time you start a trial or paid plan. Before you start a trial there is nothing to manage.</p>
 <p><strong>Billing isn&#39;t fully switched on yet banner.</strong> Vidflow shows this if Stripe is not fully configured on the current environment. You can still browse plans; checkout opens as soon as billing is live.</p>
 <h2 id="related-articles"><a class="heading-anchor" href="#related-articles" aria-label="Link to this section">#</a>Related articles</h2>
 <ul><li><a href="/help/plans-and-features/">Plans and features</a></li><li><a href="/help/usage-limits/">Usage limits and monthly allowances</a></li><li><a href="/help/data-privacy/">Your data and privacy</a></li><li><a href="/help/contact-support/">Contact support</a></li></ul>
@@ -132,7 +132,7 @@
     <p>Still stuck? <a href="mailto:support@vidflow.io">Email support@vidflow.io</a>.</p>
     <nav class="footer-links">
       <a href="https://app.vidflow.io/privacy" rel="noopener noreferrer" target="_blank">Privacy</a>
-      <a href="/terms">Terms</a>
+      <a href="https://app.vidflow.io/terms" rel="noopener noreferrer" target="_blank">Terms</a>
     </nav>
   </div>
 </footer>

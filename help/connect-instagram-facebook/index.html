@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Connect Instagram and Facebook - Vidflow Help</title>
-<meta name="description" content="Connect Instagram and Facebook through one Meta sign-in and see what Vidflow can publish to each." />
+<meta name="description" content="Connect Instagram with or without a Facebook Page, connect Facebook, and see what Vidflow can publish to each." />
 <link rel="icon" type="image/svg+xml" href="/help/assets/logo.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -90,18 +90,19 @@
     </nav>
     <article class="article-body">
       <h1>Connect Instagram and Facebook</h1>
-      <p class="article-updated">Updated October 20, 2026</p>
-      <p><strong>Facebook &amp; Instagram</strong> is a single Meta sign-in that links your Facebook Page and any Instagram professional account attached to it during the same flow. It is how you connect both platforms in Vidflow, and it also gives you Instagram metrics in Analytics.</p>
-<blockquote class="callout callout-note"><span class="callout-label">Note</span><p><strong>Note:</strong> The separate <strong>Instagram only</strong> option (an Instagram sign-in with no Facebook Page) is no longer offered for new connections. If you already connected an account that way, it keeps posting and you can reconnect it from the Connected Accounts list on the <strong>Connections</strong> tab. To connect a new Instagram account, use Facebook &amp; Instagram.</p></blockquote>
+      <p class="article-updated">Updated December 28, 2026</p>
+      <p>There are two ways to connect. <strong>Facebook &amp; Instagram</strong> is a single Meta sign-in that links your Facebook Page and any Instagram professional account attached to it, and it gives you Instagram metrics in Analytics. <strong>Instagram only</strong> is an Instagram sign-in for a Business or Creator account with no Facebook Page.</p>
+<blockquote class="callout callout-note"><span class="callout-label">Note</span><p><strong>Note:</strong> Post metrics are not available for accounts connected with Instagram only. Personal Instagram accounts need to switch to a Business or Creator account in the Instagram app first.</p></blockquote>
 <h2 id="how-the-facebook-instagram-connection-works"><a class="heading-anchor" href="#how-the-facebook-instagram-connection-works" aria-label="Link to this section">#</a>How the Facebook &amp; Instagram connection works</h2>
 <p>Publishing runs through Meta&#39;s Graph API using your Facebook Page as the anchor. Instagram videos post as Reels through a two-step process: Vidflow creates a media container from your video, waits for Meta to finish processing it, then publishes the container. Facebook picks the right endpoint automatically based on what you&#39;re posting, video goes to the Page&#39;s video endpoint with a title and description, image goes to photos, text-only goes to the feed. Both platforms rely on the same stored Meta token, so a problem with one (like an expired token) affects both at once.</p>
 <h2 id="what-you-need-before-connecting-facebook-instagram"><a class="heading-anchor" href="#what-you-need-before-connecting-facebook-instagram" aria-label="Link to this section">#</a>What you need before connecting Facebook &amp; Instagram</h2>
-<ul><li>A <strong>Facebook Page</strong>. Vidflow publishes to Facebook through a Page, not a personal profile.</li><li>For Instagram, a <strong>professional (business) Instagram account linked to that Facebook Page</strong>. A personal Instagram account with no Page connection will not appear.</li></ul>
+<ul><li>A <strong>Facebook Page</strong>. Vidflow publishes to Facebook through a Page, not a personal profile.</li><li>For Instagram through this option, a <strong>professional (business) Instagram account linked to that Facebook Page</strong>. If your Instagram has no Page, use <strong>Instagram only</strong>.</li></ul>
 <p>If your Instagram is not yet set up as a professional account linked to a Page, do that in Meta&#39;s own settings first, then connect in Vidflow.</p>
 <h2 id="connect-steps-for-facebook-instagram"><a class="heading-anchor" href="#connect-steps-for-facebook-instagram" aria-label="Link to this section">#</a>Connect steps for Facebook &amp; Instagram</h2>
 <ol><li>Open <strong>Workspace Settings</strong>.</li><li>Click the <strong>Connections</strong> tab.</li><li>Click <strong>Facebook &amp; Instagram</strong>.</li><li>Sign in on Meta&#39;s page and approve access, including access to your Pages.</li><li>You are returned to Vidflow. Vidflow links your Facebook Page automatically, and links Instagram too if a professional Instagram account is attached to that Page.</li></ol>
-<h2 id="an-account-already-connected-with-instagram-only"><a class="heading-anchor" href="#an-account-already-connected-with-instagram-only" aria-label="Link to this section">#</a>An account already connected with Instagram only</h2>
-<p>An Instagram account connected with Instagram only before that option closed keeps working. It publishes Reels and single image posts with a caption of up to 2200 characters, and Vidflow renews its 60-day token automatically. It does not collect Instagram analytics, and Analytics shows a note saying so. If Instagram revokes the authorization, Vidflow pauses publishing to the account and shows a <strong>Needs reconnect</strong> badge on it in the Connections tab. Reconnect it from there.</p>
+<h2 id="connect-with-instagram-only"><a class="heading-anchor" href="#connect-with-instagram-only" aria-label="Link to this section">#</a>Connect with Instagram only</h2>
+<ol><li>Open <strong>Workspace Settings</strong>.</li><li>Click the <strong>Connections</strong> tab.</li><li>Click <strong>Instagram only</strong>.</li><li>Sign in on Instagram&#39;s page and approve access.</li><li>You are returned to Vidflow with your Instagram account listed as connected.</li></ol>
+<p>An account connected this way publishes Reels and single image posts with a caption of up to 2200 characters, and Vidflow renews its 60-day token automatically. It does not collect Instagram analytics, and Analytics shows a note saying so. If Instagram revokes the authorization, Vidflow pauses publishing to the account and shows a <strong>Needs reconnect</strong> badge on it in the Connections tab. Reconnect it from there.</p>
 <h2 id="what-vidflow-can-publish-through-facebook-instagram"><a class="heading-anchor" href="#what-vidflow-can-publish-through-facebook-instagram" aria-label="Link to this section">#</a>What Vidflow can publish through Facebook &amp; Instagram</h2>
 <ul><li><strong>Instagram</strong>: video posts published as Reels, with a caption.</li><li><strong>Facebook</strong>: video posts to your Page, with a title and description.</li></ul>
 <p>Both need a video file. Vidflow does not publish image-only or text-only posts to either platform today.</p>
@@ -114,8 +115,8 @@
 <h2 id="troubleshooting"><a class="heading-anchor" href="#troubleshooting" aria-label="Link to this section">#</a>Troubleshooting</h2>
 <p><strong>No connected account error when trying to post.</strong> You will see &quot;No {platform} account connected. Connect one in Brand Settings.&quot; This usually means the Meta sign-in did not find a Facebook Page, or found a Page without an attached Instagram professional account. Reconnect and confirm you are approving access to the correct Page.</p>
 <p><strong>Facebook Page ID not found.</strong> This means the stored connection lost its Page reference. Reconnect your Facebook account from the Connections tab.</p>
-<p><strong>Instagram is missing even though Facebook connected.</strong> Check that your Instagram account is a professional (business) account and is linked to the same Facebook Page in Meta&#39;s settings, then reconnect.</p>
-<p><strong>Posts are failing after previously working.</strong> Reconnect the account from the Connections tab. For a Facebook &amp; Instagram connection, this is the expected fix once Meta invalidates the stored token, since those tokens do not self-refresh. For an account connected earlier with Instagram only, it means Instagram revoked the authorization, so check that Vidflow is still listed in your Instagram app settings and that the account is still Business or Creator.</p>
+<p><strong>Instagram is missing even though Facebook connected.</strong> Check that your Instagram account is a professional (business) account and is linked to the same Facebook Page in Meta&#39;s settings, then reconnect. You can also connect it with <strong>Instagram only</strong>.</p>
+<p><strong>Posts are failing after previously working.</strong> Reconnect the account from the Connections tab. For a Facebook &amp; Instagram connection, this is the expected fix once Meta invalidates the stored token, since those tokens do not self-refresh. For an account connected with Instagram only, it means Instagram revoked the authorization, so check that Vidflow is still listed in your Instagram app settings and that the account is still Business or Creator.</p>
 <h2 id="related-articles"><a class="heading-anchor" href="#related-articles" aria-label="Link to this section">#</a>Related articles</h2>
 <ul><li><a href="/help/connect-overview/">Connect your social accounts</a></li><li><a href="/help/post-now/">Post now</a></li><li><a href="/help/youtube-publishing/">Publish episodes to YouTube</a></li><li><a href="/help/publishing-troubleshooting/">Fix publishing problems</a></li></ul>
     </article>
@@ -130,7 +131,7 @@
     <p>Still stuck? <a href="mailto:support@vidflow.io">Email support@vidflow.io</a>.</p>
     <nav class="footer-links">
       <a href="https://app.vidflow.io/privacy" rel="noopener noreferrer" target="_blank">Privacy</a>
-      <a href="/terms">Terms</a>
+      <a href="https://app.vidflow.io/terms" rel="noopener noreferrer" target="_blank">Terms</a>
     </nav>
   </div>
 </footer>

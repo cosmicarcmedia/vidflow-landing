@@ -90,15 +90,15 @@
     </nav>
     <article class="article-body">
       <h1>Usage limits and monthly allowances</h1>
-      <p class="article-updated">Updated October 22, 2026</p>
+      <p class="article-updated">Updated December 28, 2026</p>
       <p>Vidflow meters four things each month: episodes, AI generations, clip generations, and X posts. This page explains how the meters work, what counts against each one, and your options when you reach a cap.</p>
 <h2 id="how-it-works"><a class="heading-anchor" href="#how-it-works" aria-label="Link to this section">#</a>How it works</h2>
 <p>Every metered action checks your usage before it runs: Vidflow looks up your workspace owner&#39;s current plan and status, reads that plan&#39;s limit for the metric involved, and compares it to what you have used this calendar month. If you are under the limit, the action proceeds and the count goes up by one (or more, for batch actions); if you are at or over it, the action is blocked before anything is generated or charged, so a denied request never costs you a generation.</p>
 <h2 id="how-allowances-work"><a class="heading-anchor" href="#how-allowances-work" aria-label="Link to this section">#</a>How allowances work</h2>
 <ul><li>Allowances reset at the start of each calendar month (UTC).</li><li><strong>Episodes</strong> are metered per brand space. Your account&#39;s monthly total is your plan&#39;s per-brand allowance multiplied by the brand spaces on your subscription.</li><li><strong>AI generations</strong> and <strong>clip generations</strong> are account-wide pools. All of your brand spaces draw from the same two pools.</li><li><strong>X posts</strong> are metered per workspace. Each workspace has its own X allowance for the month.</li></ul>
 <p>Your plan sets the numbers:</p>
-<div class="table-wrap"><table><thead><tr><th>Plan</th><th>Episodes per month per brand space</th><th>AI generations per month</th><th>Clip generations per month</th><th>X posts per month per workspace</th></tr></thead><tbody><tr><td>Free</td><td>1</td><td>20</td><td>3</td><td>None</td></tr><tr><td>Starter</td><td>2</td><td>150</td><td>None (Pro feature)</td><td>30</td></tr><tr><td>Pro</td><td>8</td><td>600</td><td>120</td><td>100</td></tr><tr><td>Agency</td><td>8</td><td>2,500</td><td>500</td><td>300</td></tr></tbody></table></div>
-<p>A trial gets 30 X posts for the workspace, whichever plan you are trying.</p>
+<div class="table-wrap"><table><thead><tr><th>Plan</th><th>Episodes per month per brand space</th><th>AI generations per month</th><th>Clip generations per month</th><th>X posts per month per workspace</th></tr></thead><tbody><tr><td>Starter</td><td>2</td><td>150</td><td>None (Pro feature)</td><td>30</td></tr><tr><td>Pro</td><td>8</td><td>600</td><td>120</td><td>100</td></tr><tr><td>Agency</td><td>8</td><td>2,500</td><td>500</td><td>300</td></tr></tbody></table></div>
+<p>A trial has its own fixed allowance for the whole 7 days: 1 episode, 50 AI generations, 10 clips (Pro and Agency trials), and 20 published posts across all platforms, X included.</p>
 <p>Starter does not generate clips, so it has no clip allowance and no <strong>Clips</strong> meter. See <a href="/help/plans-and-features/">Plans and features</a> for the full plan matrix, including seats and connected account slots.</p>
 <h2 id="what-counts-as-an-episode"><a class="heading-anchor" href="#what-counts-as-an-episode" aria-label="Link to this section">#</a>What counts as an episode</h2>
 <p>Every long-form source you add counts as one episode, whichever way it arrives: a direct upload, a YouTube import, or an auto-import from Google Drive or Dropbox.</p>
@@ -112,8 +112,8 @@
 <p>Only an X post that publishes counts, one per post that reaches X. A post that fails or is held back uses nothing. When a workspace reaches its X allowance, the X part of a post does not go out and the post shows a message, while the post&#39;s other platforms publish normally. X posting resumes when the next month starts. A workspace with no active plan or trial cannot post to X. See <a href="/help/connect-x/">Connect X</a>.</p>
 <h2 id="connected-account-slots"><a class="heading-anchor" href="#connected-account-slots" aria-label="Link to this section">#</a>Connected account slots</h2>
 <p>Your plan also caps connected social accounts per brand space. Reconnecting an account that is already linked never uses a new slot, only a genuinely new connection does.</p>
-<h2 id="free-and-trial-branding-is-separate-from-these-limits"><a class="heading-anchor" href="#free-and-trial-branding-is-separate-from-these-limits" aria-label="Link to this section">#</a>Free and trial branding is separate from these limits</h2>
-<p>Staying under your monthly allowances is about volume. Separately, native clips rendered on the Free plan or during any trial carry a small Vidflow watermark and end card, and captions get <strong>#vidflow</strong> appended, funding the free tier rather than metering it. See <a href="/help/plans-and-features/">Plans and features</a> for the full breakdown by plan.</p>
+<h2 id="trial-branding-is-separate-from-these-limits"><a class="heading-anchor" href="#trial-branding-is-separate-from-these-limits" aria-label="Link to this section">#</a>Trial branding is separate from these limits</h2>
+<p>Staying under your monthly allowances is about volume. Separately, native clips rendered during any trial carry a small Vidflow watermark and end card, and captions get <strong>#vidflow</strong> appended. See <a href="/help/plans-and-features/">Plans and features</a> for the full breakdown by plan.</p>
 <h2 id="tracking-your-usage"><a class="heading-anchor" href="#tracking-your-usage" aria-label="Link to this section">#</a>Tracking your usage</h2>
 <p>Open the Billing page: click your avatar, choose <strong>Account settings</strong>, then <strong>Manage plan &amp; billing</strong>. The meters near the top show <strong>Episodes this month</strong>, <strong>AI generations</strong>, and, on plans that generate clips, <strong>Clips</strong> against your plan&#39;s limits. Your X post count for the month shows on the same page. Each meter has a progress bar that turns amber near the cap and red once you hit it.</p>
 <!-- screenshot: the usage meters on the Billing & plan page -->
@@ -138,7 +138,7 @@
     <p>Still stuck? <a href="mailto:support@vidflow.io">Email support@vidflow.io</a>.</p>
     <nav class="footer-links">
       <a href="https://app.vidflow.io/privacy" rel="noopener noreferrer" target="_blank">Privacy</a>
-      <a href="/terms">Terms</a>
+      <a href="https://app.vidflow.io/terms" rel="noopener noreferrer" target="_blank">Terms</a>
     </nav>
   </div>
 </footer>

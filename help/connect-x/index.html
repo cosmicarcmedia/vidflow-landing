@@ -90,7 +90,7 @@
     </nav>
     <article class="article-body">
       <h1>Connect X</h1>
-      <p class="article-updated">Updated October 22, 2026</p>
+      <p class="article-updated">Updated December 28, 2026</p>
       <p>Connect X (Twitter) to publish text and media posts from Vidflow.</p>
 <h2 id="how-it-works"><a class="heading-anchor" href="#how-it-works" aria-label="Link to this section">#</a>How it works</h2>
 <p>Vidflow posts through X&#39;s v2 API using an OAuth 2.0 token that carries a rotating refresh token. Vidflow refreshes it automatically in the background well before it expires, and every refresh attempt is deduplicated so overlapping schedule and Post Now activity can&#39;t burn through the one-time-use refresh token by racing each other. When media is attached, it&#39;s uploaded to X first and the resulting media id is attached to the post; video uploads process on X&#39;s side asynchronously, which is why a video post can take a couple of minutes to fully appear.</p>
@@ -102,7 +102,7 @@
 <ul><li>Post text: 280 characters. Scheduled content items are automatically sliced to this length.</li><li>Media: 512MB hard cap. Video uploads process asynchronously on X&#39;s side, which can take up to about 2 minutes before the post finishes.</li></ul>
 <h2 id="monthly-x-post-cap"><a class="heading-anchor" href="#monthly-x-post-cap" aria-label="Link to this section">#</a>Monthly X post cap</h2>
 <p>Each workspace has a monthly allowance of X posts, set by plan:</p>
-<div class="table-wrap"><table><thead><tr><th>Plan</th><th>X posts per month per workspace</th></tr></thead><tbody><tr><td>Starter</td><td>30</td></tr><tr><td>Pro</td><td>100</td></tr><tr><td>Agency</td><td>300</td></tr><tr><td>Trial</td><td>30</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Plan</th><th>X posts per month per workspace</th></tr></thead><tbody><tr><td>Starter</td><td>30</td></tr><tr><td>Pro</td><td>100</td></tr><tr><td>Agency</td><td>300</td></tr><tr><td>Trial</td><td>20 published posts in total, across all platforms</td></tr></tbody></table></div>
 <ul><li>Only an X post that publishes counts. A post that fails, or one that is held back, does not use any of the allowance.</li><li>The count shows on the <strong>Billing</strong> page next to your other usage meters.</li><li>When the cap is reached, the X part of a post does not go out and the post shows a message that the monthly X cap was reached. The post&#39;s other platforms publish normally.</li><li>The count resets when the next month starts, and X posting resumes then. You can also upgrade to a larger plan for a higher cap. See <a href="/help/usage-limits/">Usage limits and monthly allowances</a>.</li><li>A workspace with no active plan or trial cannot post to X.</li></ul>
 <h2 id="token-lifetime-and-reconnect"><a class="heading-anchor" href="#token-lifetime-and-reconnect" aria-label="Link to this section">#</a>Token lifetime and reconnect</h2>
 <p>X issues rotating refresh tokens, and Vidflow refreshes them automatically in the background, deduplicated so that overlapping refresh attempts cannot burn through the token family. Most connections need no attention.</p>
@@ -131,7 +131,7 @@
     <p>Still stuck? <a href="mailto:support@vidflow.io">Email support@vidflow.io</a>.</p>
     <nav class="footer-links">
       <a href="https://app.vidflow.io/privacy" rel="noopener noreferrer" target="_blank">Privacy</a>
-      <a href="/terms">Terms</a>
+      <a href="https://app.vidflow.io/terms" rel="noopener noreferrer" target="_blank">Terms</a>
     </nav>
   </div>
 </footer>

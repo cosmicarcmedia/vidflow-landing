@@ -90,9 +90,9 @@
     </nav>
     <article class="article-body">
       <h1>Build your first flow</h1>
-      <p class="article-updated">Updated October 22, 2026</p>
+      <p class="article-updated">Updated December 28, 2026</p>
       <p>Build a flow that turns each new episode into content automatically. This walkthrough covers the editor, connecting nodes, router branches, branch filters, and the first run.</p>
-<blockquote class="callout callout-note"><span class="callout-label">Note</span><p><strong>Note:</strong> Building and running a flow you create yourself requires the Pro or Agency plan. Every workspace already has one flow running for free: <strong>First Content Pack</strong>, installed automatically and active from day one. See <a href="/help/flows-overview/">Flows overview</a> and <a href="/help/plans-and-features/">Plans and features</a>.</p></blockquote>
+<blockquote class="callout callout-note"><span class="callout-label">Note</span><p><strong>Note:</strong> Building and running a flow you create yourself requires the Pro or Agency plan. Every workspace already has one flow running on every plan: <strong>First Content Pack</strong>, installed automatically and active from day one. See <a href="/help/flows-overview/">Flows overview</a> and <a href="/help/plans-and-features/">Plans and features</a>.</p></blockquote>
 <h2 id="how-it-works"><a class="heading-anchor" href="#how-it-works" aria-label="Link to this section">#</a>How it works</h2>
 <p>A flow is a graph of nodes saved as one record: a trigger, the processing and publishing nodes you connect to it, and the edges between them. Running a flow walks that graph starting from the trigger, executes each node in turn (an AI node calls the model, a Save node writes to the library, and so on), and writes a step-by-step log you can read afterward in <strong>History</strong>. Nothing is committed to your library until a run reaches a Save or Post node, so you can safely build and test a flow before it ever creates real content.</p>
 <h2 id="create-the-flow"><a class="heading-anchor" href="#create-the-flow" aria-label="Link to this section">#</a>Create the flow</h2>
@@ -107,6 +107,7 @@
 <p>Right-click a node for <strong>Edit</strong>, <strong>Duplicate</strong>, <strong>Disconnect</strong> (removes all of that node&#39;s connections), and <strong>Delete</strong>. Right-click a connection for <strong>Delete Connection</strong>.</p>
 <h2 id="router-branches"><a class="heading-anchor" href="#router-branches" aria-label="Link to this section">#</a>Router branches</h2>
 <p>A <strong>Router</strong> splits the flow into parallel branches, and every connected branch runs. To add a branch, drag a node close to the router and it connects on its own.</p>
+<p>Every other node has one output. If a node already has one, the editor won&#39;t add a second and tells you to use a Router: drop a Router on the node&#39;s connection, then connect each branch to the Router. Flows saved before this rule keep their connections and run as they always have.</p>
 <p>To remove a branch, right-click the connected node and choose <strong>Disconnect</strong>. You can also right-click the connection line itself and choose <strong>Delete Connection</strong> to remove only that link. Moving a node around the canvas never detaches it; removal is always an explicit action.</p>
 <h2 id="branch-filters"><a class="heading-anchor" href="#branch-filters" aria-label="Link to this section">#</a>Branch filters</h2>
 <p>Any connection can carry a filter, so only matching content continues down that branch. Click the filter icon in the middle of a connection to open the <strong>Branch filter</strong> panel, then click <strong>+ Add condition</strong>.</p>
@@ -135,7 +136,7 @@
     <p>Still stuck? <a href="mailto:support@vidflow.io">Email support@vidflow.io</a>.</p>
     <nav class="footer-links">
       <a href="https://app.vidflow.io/privacy" rel="noopener noreferrer" target="_blank">Privacy</a>
-      <a href="/terms">Terms</a>
+      <a href="https://app.vidflow.io/terms" rel="noopener noreferrer" target="_blank">Terms</a>
     </nav>
   </div>
 </footer>

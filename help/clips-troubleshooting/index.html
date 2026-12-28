@@ -90,14 +90,14 @@
     </nav>
     <article class="article-body">
       <h1>Clips troubleshooting</h1>
-      <p class="article-updated">Updated October 1, 2026</p>
+      <p class="article-updated">Updated December 28, 2026</p>
       <p>Common problems when generating or editing clips, and what to do about each one.</p>
 <h2 id="opusclip-isnt-connected-for-this-workspace-yet"><a class="heading-anchor" href="#opusclip-isnt-connected-for-this-workspace-yet" aria-label="Link to this section">#</a>&quot;OpusClip isn&#39;t connected for this workspace yet&quot;</h2>
 <p>This appears in the Clip Generator when you select the OpusClip engine but no OpusClip API key is connected for the current workspace. The <strong>Generate Clips</strong> button is disabled until you fix this.</p>
 <p>Fix it one of two ways:</p>
 <ol><li>Go to <strong>Workspace Settings &gt; Connections</strong> and connect this workspace&#39;s OpusClip API key. See <a href="/help/opusclip-engine/">Using OpusClip with Vidflow</a>.</li><li>Or switch to the <strong>Native</strong> engine, which needs no connector.</li></ol>
 <h2 id="native-clips-need-the-actual-video-file"><a class="heading-anchor" href="#native-clips-need-the-actual-video-file" aria-label="Link to this section">#</a>&quot;Native clips need the actual video file&quot;</h2>
-<p>This appears when you try to run the Native engine on an episode that was added as a link (for example, a YouTube URL) with no uploaded media. Native cannot work from a link alone.</p>
+<p>This appears when you try to run the Native engine on an episode that was added as a link from somewhere other than YouTube, with no uploaded media. Native can fetch a YouTube video itself, and no other link.</p>
 <p>Fix it one of two ways:</p>
 <ol><li>Upload the video file to that episode, then run Native again.</li><li>Or switch to the OpusClip engine, which can fetch link-only sources itself.</li></ol>
 <h2 id="generation-seems-stuck"><a class="heading-anchor" href="#generation-seems-stuck" aria-label="Link to this section">#</a>Generation seems stuck</h2>
@@ -113,7 +113,7 @@
 <h2 id="captions-are-hard-to-read-against-the-footage"><a class="heading-anchor" href="#captions-are-hard-to-read-against-the-footage" aria-label="Link to this section">#</a>Captions are hard to read against the footage</h2>
 <p>This usually means the caption style is fighting the background rather than something being broken. Plain white text can wash out against light or busy footage. Open the clip, switch to <strong>Box Background</strong> in the Captions tab or the AI Clip Writing panel, and click <strong>Render Edited Clip</strong> to burn in the new style. See <a href="/help/caption-styles/">Caption styles</a> for what each style looks like and when to reach for it.</p>
 <h2 id="a-rendered-clip-has-a-watermark-and-end-card"><a class="heading-anchor" href="#a-rendered-clip-has-a-watermark-and-end-card" aria-label="Link to this section">#</a>A rendered clip has a watermark and end card</h2>
-<p>Free and trial workspaces get a Vidflow watermark and end card on rendered clips, plus a <code>#vidflow</code> hashtag on trial captions. This is expected, not a bug. It goes away on a paid plan; Starter keeps only the light end card. See <a href="/help/plans-and-features/">Plans and features</a>.</p>
+<p>Trial workspaces get a Vidflow watermark and end card on rendered clips, plus a <code>#vidflow</code> hashtag on trial captions. This is expected, not a bug. It goes away on a paid plan; Starter keeps only the light end card. See <a href="/help/plans-and-features/">Plans and features</a>.</p>
 <h2 id="related-articles"><a class="heading-anchor" href="#related-articles" aria-label="Link to this section">#</a>Related articles</h2>
 <ul><li><a href="/help/generate-clips/">Generate clips from a long video</a></li><li><a href="/help/native-clip-engine/">The Native clip engine</a></li><li><a href="/help/opusclip-engine/">Using OpusClip with Vidflow</a></li><li><a href="/help/caption-styles/">Caption styles</a></li><li><a href="/help/contact-support/">Contact support</a></li></ul>
     </article>
@@ -128,7 +128,7 @@
     <p>Still stuck? <a href="mailto:support@vidflow.io">Email support@vidflow.io</a>.</p>
     <nav class="footer-links">
       <a href="https://app.vidflow.io/privacy" rel="noopener noreferrer" target="_blank">Privacy</a>
-      <a href="/terms">Terms</a>
+      <a href="https://app.vidflow.io/terms" rel="noopener noreferrer" target="_blank">Terms</a>
     </nav>
   </div>
 </footer>
