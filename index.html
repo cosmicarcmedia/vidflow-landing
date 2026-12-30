@@ -134,6 +134,38 @@
           },
           {
             "@type": "Question",
+            "name": "Which plan makes the clips?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pro and Agency. Pro includes 120 AI clips a month and Agency includes 500. Starter does not make clips or images. You can still upload finished clips to it, then write captions, get approval and schedule them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when the trial ends?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The plan you picked starts and your card is charged its monthly price. We email you about 3 days before with the date and the amount. Cancel before the trial ends and you are not charged."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In the app, open Settings, then Billing, then Manage billing. After the trial, a cancellation takes effect at the end of the month you paid for. New subscribers can ask for a full refund of the first charge within 14 days by emailing support@vidflow.io."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are there limits on the trial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It covers 1 episode, 50 AI generations and 20 published posts, plus 10 AI clips on a Pro or Agency trial. Flows, bulk actions, team seats and extra brands open when the plan starts. Trial clips carry a small Vidflow watermark and end card, and trial posts get #vidflow in the caption."
+            }
+          },
+          {
+            "@type": "Question",
             "name": "Can I bring my own clipping key?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -1590,6 +1622,43 @@
       .vlb[open] { animation: none; }
       .vlb-hint, .vlb-bgbtn, .vlb-close { transition: none; }
     }
+
+    /* ── Conversion pass, 2026-12-30 ─────────────── */
+    /* The lower line covers about a tenth of the big letters at every size, as first designed. */
+    .hero .hero-sub-wrap { margin-top: -0.6em; font-size: clamp(24px, 4vw, 46px); }
+    .hero .hero-sub-wrap::before { top: 0; }
+    .hero .hero-sub { font-size: 1em; }
+    .hero .form-note strong { color: #fff; font-weight: 700; }
+    .hero .hero-terms { font-size: 15px; margin-bottom: 6px; }
+    .hero .hero-founder { margin-top: 0; }
+    .hero .own-use { max-width: 640px; margin: 28px auto 0; font-size: 16px; color: #d4d4d8; }
+    section.section { padding: 80px 0; }
+    .mid-cta { display: flex; align-items: center; justify-content: center; gap: 14px 24px; flex-wrap: wrap; margin-top: 52px; text-align: center; }
+    .mid-cta p { margin: 0; font-size: 17px; font-weight: 600; color: #fff; }
+    .plan-cards .plan-pick { border-color: rgba(236,72,153,0.7); box-shadow: 0 0 40px rgba(236,72,153,0.16); }
+    .audience-card--violet.plan-pick .tier-badge { align-self: flex-start; color: #fff; background: #be2e6b; border-color: #be2e6b; font-size: 11px; }
+    .audience.plan-cards ul { margin-bottom: 24px; }
+    .plan-cards ul li.no { color: #a1a1aa; }
+    .plan-cards ul li.no::before { content: '\2715'; color: #a1a1aa; }
+    .trial-facts { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: left; }
+    .trial-facts li { font-size: 14.5px; line-height: 1.55; color: #c4c4cc; padding-left: 16px; border-left: 2px solid rgba(236,72,153,0.6); }
+    .trial-facts strong { display: block; color: #fff; font-size: 15px; margin-bottom: 2px; }
+    .guides { max-width: 640px; margin: 0 auto; padding: 8px 0 56px; text-align: center; font-size: 15px; color: #a1a1aa; }
+    .guides a { color: #c4b5fd; text-decoration: underline; text-underline-offset: 3px; }
+    .phone-cta { display: none; }
+    @media (max-width: 800px) { .trial-facts { grid-template-columns: 1fr; } }
+    @media (max-width: 600px) {
+      section.section { padding: 52px 0; }
+      .mid-cta { flex-direction: column; margin-top: 36px; }
+      .hero .hero-terms { font-size: 14px; }
+      .phone-cta { position: fixed; z-index: 60; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: rgba(16,10,34,0.96); border-top: 1px solid rgba(255,255,255,0.12); transform: translateY(110%); visibility: hidden; transition: transform 0.2s ease, visibility 0.2s; }
+      .phone-cta.on { transform: none; visibility: visible; }
+      .phone-cta .btn { padding: 12px 18px; }
+      .phone-cta span { font-size: 13px; color: #d4d4d8; text-align: right; }
+      footer { padding-bottom: 40px; }
+    }
+    @media (max-width: 360px) { nav .nav-links a[href="/pricing"] { display: none; } }
+    @media (prefers-reduced-motion: reduce) { .phone-cta { transition: none; } }
   </style>
 </head>
 <body>
@@ -1642,19 +1711,18 @@
       </div>
       <div class="hero-first">
       <div class="badge"><span class="dot"></span> Built for content agencies</div>
-      <h1><span class="hero-display"><span class="hero-the">THE </span><span class="grad">CONTENT ENGINE</span></span><span class="hero-sub-wrap"><span class="hero-sub">that replaces your editing stack</span></span></h1>
+      <h1><span class="hero-display"><span class="hero-the">THE </span><span class="grad">CONTENT ENGINE</span></span><span class="hero-sub-wrap"><span class="hero-sub">that turns one video into a week of posts</span></span></h1>
       <p class="subtitle">
-        Vidflow turns one client episode into a week of social posts.
-        AI clips, vertical reframes, captions, posts, approvals, and scheduling
-        in one place instead of five tools.
+        Upload an episode. Vidflow cuts the clips, writes the captions in your client's voice,
+        gets the client's approval from one link, and posts on schedule.
       </p>
 
       <div class="hero-cta">
-        <a class="btn btn-primary" href="https://app.vidflow.io/signup">Start free trial</a>
+        <a class="btn btn-primary" href="https://app.vidflow.io/signup">Start your free trial</a>
         <a class="btn btn-ghost" href="/pricing">See pricing</a>
       </div>
-      <p class="form-note">7 days free. A card is required to start. Cancel anytime.</p>
-      <p class="form-note" style="margin-top:6px;">Get the <a href="/map">1-to-30 Map</a>, the checklist that turns one video into 30 pieces of content. Run an agency? <a href="/approvals">Grab the Approval Pack</a>.</p>
+      <p class="form-note hero-terms"><strong>$0 today.</strong> 7 days free with a card on file. We email you before the trial ends, and you can cancel anytime.</p>
+      <p class="form-note hero-founder">The first 100 accounts keep the price they sign up at. <a href="/pricing">Read the offer</a></p>
       <button type="button" class="hero-bg-toggle" id="hero-bg-toggle" aria-label="Pause the background animation" hidden></button>
       </div>
 
@@ -1696,6 +1764,7 @@
           <span class="proof-stat-label">client logins needed</span>
         </div>
       </div>
+      <p class="own-use">We run our own agency on it. Cosmic Arc Media has sent more than 350 posts to Facebook, Instagram, TikTok and YouTube through Vidflow since October 2026.</p>
     </section>
 
     <!-- ── THE PROBLEM ───────────────────────────── -->
@@ -1976,6 +2045,10 @@
         </div>
           </div>
         </div>
+      </div>
+      <div class="mid-cta">
+        <p>Your first episode is included in the trial.</p>
+        <a class="btn btn-primary" href="https://app.vidflow.io/signup">Start your free trial</a>
       </div>
     </section>
 
@@ -2457,6 +2530,10 @@
         </div>
 
       </div><!-- /screenrec-grid -->
+      <div class="mid-cta">
+        <p>Connect an account and schedule your first post today.</p>
+        <a class="btn btn-primary" href="https://app.vidflow.io/signup">Start your free trial</a>
+      </div>
     </section>
 
     <!-- ── WHO IT'S FOR ──────────────────────────── -->
@@ -2500,13 +2577,17 @@
           </ul>
         </div>
       </div>
+      <div class="mid-cta">
+        <p>Pick a plan, add a card, and pay nothing for 7 days.</p>
+        <a class="btn btn-primary" href="https://app.vidflow.io/signup">Start your free trial</a>
+      </div>
     </section>
 
     <!-- ── PRICING ───────────────────────────────── -->
     <section class="section section-center" id="pricing">
       <span class="eyebrow">Pricing</span>
       <h2>Three plans, each with a 7 day free trial.</h2>
-      <p class="section-intro">A card is required to start. Plans renew monthly and you can cancel anytime.</p>
+      <p class="section-intro">AI clips start on Pro. Starter is for teams that already have their clips cut and need the writing, approvals and scheduling.</p>
 
       <div class="audience plan-cards">
         <div class="audience-card audience-card--pink">
@@ -2517,19 +2598,22 @@
             <li>2 episodes and 150 AI generations a month</li>
             <li>Captions, text posts and blog posts in your voice</li>
             <li>Scheduling, publishing and client approvals</li>
+            <li class="no">No AI clips or AI images</li>
           </ul>
-          <a class="btn btn-primary" href="https://app.vidflow.io/signup?plan=starter" aria-label="Start free trial on Starter">Start free trial</a>
+          <a class="btn btn-primary" href="https://app.vidflow.io/signup?plan=starter" aria-label="Try Starter free for 7 days">Try Starter free</a>
         </div>
-        <div class="audience-card audience-card--violet">
+        <div class="audience-card audience-card--violet plan-pick">
+          <div class="tier-badge">AI clips included</div>
           <h3>Pro</h3>
           <p class="plan-price">$79<span> a month</span></p>
           <ul>
             <li>Everything in Starter</li>
             <li>2 seats and 10 connected accounts</li>
-            <li>8 episodes, 120 clips and 600 AI generations a month</li>
+            <li>120 AI clips from 8 episodes a month</li>
+            <li>600 AI generations a month</li>
             <li>AI images, Flows and bulk actions</li>
           </ul>
-          <a class="btn btn-primary" href="https://app.vidflow.io/signup?plan=pro" aria-label="Start free trial on Pro">Start free trial</a>
+          <a class="btn btn-primary" href="https://app.vidflow.io/signup?plan=pro" aria-label="Try Pro free for 7 days">Try Pro free</a>
         </div>
         <div class="audience-card audience-card--indigo">
           <h3>Agency</h3>
@@ -2537,13 +2621,18 @@
           <ul>
             <li>Everything in Pro</li>
             <li>10 seats and unlimited connected accounts</li>
-            <li>500 clips and 2,500 AI generations a month</li>
+            <li>500 AI clips and 2,500 AI generations a month</li>
             <li>1 brand included, more at $49 a month each</li>
           </ul>
-          <a class="btn btn-primary" href="https://app.vidflow.io/signup?plan=agency" aria-label="Start free trial on Agency">Start free trial</a>
+          <a class="btn btn-primary" href="https://app.vidflow.io/signup?plan=agency" aria-label="Try Agency free for 7 days">Try Agency free</a>
         </div>
       </div>
-      <p class="plan-terms">Trials have their own usage limits. <a href="/pricing">Compare the plans and read the trial limits</a>.</p>
+      <ul class="trial-facts">
+        <li><strong>In the trial</strong>1 episode, 50 AI generations and 20 published posts. Pro and Agency trials add 10 AI clips.</li>
+        <li><strong>Before you pay</strong>We email you about 3 days ahead with the date and the amount. Cancel by then and you pay nothing.</li>
+        <li><strong>After you pay</strong>New subscribers can ask for a full refund of the first charge within 14 days.</li>
+      </ul>
+      <p class="plan-terms">The first 100 accounts keep the price they sign up at for as long as they stay subscribed. <a href="/pricing">Compare the plans</a>.</p>
     </section>
 
     <!-- ── FAQ ───────────────────────────────────── -->
@@ -2571,6 +2660,22 @@
             <div class="faq-body">Starter is $29 a month, Pro is $79, and Agency is $199. Extra brand spaces on Agency are $49 a month each. Every plan starts with a 7 day free trial. A card is required to start, plans renew monthly, and you can cancel anytime. <a href="/pricing" style="text-decoration:underline">See the plans</a>.</div>
           </details>
           <details class="faq-item">
+            <summary>Which plan makes the clips?</summary>
+            <div class="faq-body">Pro and Agency. Pro includes 120 AI clips a month and Agency includes 500. Starter does not make clips or images. You can still upload finished clips to it, then write captions, get approval and schedule them.</div>
+          </details>
+          <details class="faq-item">
+            <summary>What happens when the trial ends?</summary>
+            <div class="faq-body">The plan you picked starts and your card is charged its monthly price. We email you about 3 days before with the date and the amount. Cancel before the trial ends and you are not charged.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How do I cancel?</summary>
+            <div class="faq-body">In the app, open Settings, then Billing, then Manage billing. After the trial, a cancellation takes effect at the end of the month you paid for. New subscribers can ask for a full refund of the first charge within 14 days by emailing support@vidflow.io.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Are there limits on the trial?</summary>
+            <div class="faq-body">Yes. It covers 1 episode, 50 AI generations and 20 published posts, plus 10 AI clips on a Pro or Agency trial. Flows, bulk actions, team seats and extra brands open when the plan starts. Trial clips carry a small Vidflow watermark and end card, and trial posts get #vidflow in the caption.</div>
+          </details>
+          <details class="faq-item">
             <summary>Can I bring my own clipping key?</summary>
             <div class="faq-body">For clipping, yes. The OpusClip engine runs on your own OpusClip API key, connected per workspace, and OpusClip bills you for it. The built-in engine needs no key.</div>
           </details>
@@ -2585,6 +2690,9 @@
         </div>
       </div>
     </section>
+
+    <!-- ── FREE GUIDES ───────────────────────────── -->
+    <p class="guides">Not ready to start? Take the free <a href="/map">1-to-30 Map</a>, a checklist that turns one video into 30 pieces of content, or the <a href="/approvals">Approval Pack</a> for agencies.</p>
 
     <!-- ── CONTACT ──────────────────────────────── -->
     <section class="section section-center" id="contact">
@@ -2616,14 +2724,15 @@
     <!-- ── FINAL CTA ─────────────────────────────── -->
     <div class="final-cta">
       <h2>Start your free trial.</h2>
-      <p class="subtitle">If you run content for multiple clients and you're tired of babysitting five tools, put one episode through Vidflow. 7 days free. A card is required to start. Cancel anytime.</p>
+      <p class="subtitle">If you run content for multiple clients and you're tired of babysitting five tools, put one episode through Vidflow. $0 today, 7 days free with a card on file, and you can cancel anytime.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="https://app.vidflow.io/signup">Start free trial</a>
+        <a class="btn btn-primary" href="https://app.vidflow.io/signup">Start your free trial</a>
         <a class="btn btn-ghost" href="/pricing">See pricing</a>
       </div>
     </div>
 
     </main>
+    <div class="phone-cta" id="phone-cta" aria-hidden="true"><a class="btn btn-primary" href="https://app.vidflow.io/signup" tabindex="-1">Start your free trial</a><span>$0 today. 7 days free.</span></div>
     <footer role="contentinfo">
       <div>© <span id="year"></span> Vidflow · Made by Cosmic Arc Media</div>
       <div><a href="/pricing">Pricing</a> · <a href="/help/">Help center</a> · <a href="https://app.vidflow.io/privacy">Privacy Policy</a> · <a href="https://app.vidflow.io/terms">Terms of Service</a> · <a href="mailto:landon@cosmicarcmedia.com">landon@cosmicarcmedia.com</a></div>
@@ -2711,6 +2820,22 @@
         }
       }, { threshold: 0.3 });
       io.observe(section);
+    })();
+
+    // ── Phone trial bar: shows once the first screen's button is gone, hides again at the pricing cards and the last button ──
+    (function () {
+      const bar = document.getElementById('phone-cta');
+      const watch = [document.querySelector('.hero .hero-cta'), document.querySelector('.plan-cards'), document.querySelector('.final-cta'), document.querySelector('footer')].filter(Boolean);
+      if (!bar || !('IntersectionObserver' in window)) return;
+      const seen = new Set();
+      const io = new IntersectionObserver((es) => {
+        es.forEach((e) => (e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)));
+        const on = seen.size === 0;
+        bar.classList.toggle('on', on);
+        bar.setAttribute('aria-hidden', String(!on));
+        bar.querySelector('a').tabIndex = on ? 0 : -1;
+      });
+      watch.forEach((el) => io.observe(el));
     })();
 
     // ── Nav: transparent → frosted glass on scroll ───────────────────────
