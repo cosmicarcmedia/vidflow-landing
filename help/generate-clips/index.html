@@ -90,11 +90,11 @@
     </nav>
     <article class="article-body">
       <h1>Generate clips from a long video</h1>
-      <p class="article-updated">Updated November 3, 2026</p>
+      <p class="article-updated">Updated December 30, 2026</p>
       <p>Use the Clip Generator to turn a long-form video into a batch of short clips. Pick a source, choose an engine, set your options, and Vidflow finds the moments and renders the clips for you.</p>
 <h2 id="how-it-works"><a class="heading-anchor" href="#how-it-works" aria-label="Link to this section">#</a>How it works</h2>
 <p>Vidflow ships two clip engines. Native, the default, is built in house: it transcribes your video word by word, has an AI read that transcript to score and pick the strongest moments, then reframes, captions, and renders each one on Vidflow&#39;s own infrastructure, no third-party account needed. OpusClip is an optional engine you connect with your own OpusClip API key; it fetches and clips the source video on OpusClip&#39;s side.</p>
-<blockquote class="callout callout-note"><span class="callout-label">Note</span><p><strong>Note:</strong> Clip generation is part of the Pro and Agency plans. On Starter the Clip Generator shows &quot;Clip generation is part of Pro.&quot; with a button to the Billing page. You can still upload your own finished clips and schedule them. A trial of Pro or Agency can generate clips, up to the trial&#39;s 10-clip allowance. See <a href="/help/plans-and-features/">Plans and features</a>.</p></blockquote>
+<blockquote class="callout callout-note"><span class="callout-label">Note</span><p><strong>Note:</strong> Every paid plan generates clips: 20 a month on Starter, 120 on Pro, and 500 on Agency. A trial can generate up to 10. Each clip counts as one, and an OpusClip project counts as one. If you ask for more clips than you have left, Vidflow makes what is left and tells you. See <a href="/help/usage-limits/">Usage limits and monthly allowances</a>.</p></blockquote>
 <h2 id="before-you-start"><a class="heading-anchor" href="#before-you-start" aria-label="Link to this section">#</a>Before you start</h2>
 <p>You need a source video: an existing episode with a video file, an uploaded video or audio file, or a YouTube link. You also need at least one clip engine available. Vidflow ships two:</p>
 <ul><li><strong>Native</strong>, Vidflow&#39;s in-house engine. No setup, works out of the box, and needs no API key.</li><li><strong>OpusClip</strong>, a third-party engine that requires your own OpusClip API key connected for the workspace.</li></ul>
@@ -105,6 +105,7 @@
 <p>Under <strong>Source</strong>, choose one of three tabs:</p>
 <ol><li><strong>Existing episode</strong>: select any episode in your library that already has a video file.</li><li><strong>Upload file</strong>: click <strong>Choose video or audio file</strong> to upload a new file. This adds the file to your library as a new episode, then clips it.</li><li><strong>YouTube link</strong>: paste a YouTube URL and click <strong>Add</strong>. This adds the video to your library as a new episode, then clips it.</li></ol>
 <blockquote class="callout callout-note"><span class="callout-label">Note</span><p><strong>Note:</strong> With the Native engine, a YouTube link takes longer to start, because Vidflow fetches a copy of the video first. An uploaded file skips that step and gives a sharper source.</p></blockquote>
+<p>With the Native engine, that copy also uses your plan&#39;s hours of YouTube video for clips, by the full length of the video. If it does not fit in what you have left, the run does not start. Uploaded files do not count. See <a href="/help/usage-limits/">Usage limits</a>.</p>
 <h2 id="choose-an-engine"><a class="heading-anchor" href="#choose-an-engine" aria-label="Link to this section">#</a>Choose an engine</h2>
 <p>Near the top of the page, pick <strong>Native</strong> or <strong>OpusClip</strong>. Native is the default engine and is currently in beta; it needs no connector at all.</p>
 <p>If OpusClip is not connected for your workspace, you will see a message telling you to add your OpusClip API key in <strong>Workspace Settings, Connections</strong>, or switch to the Native engine, which needs no connector.</p>
