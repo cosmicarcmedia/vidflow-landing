@@ -31,11 +31,11 @@ Vidflow automates the entire post-production content pipeline:
 
 Monthly plans, each with a 7 day free trial. A card is required to start, plans renew monthly, and you can cancel anytime. Full detail: https://vidflow.io/pricing
 
-- **Starter, $29 a month:** 1 brand, 1 seat, 3 connected social accounts, 2 episodes, 150 AI generations and 30 X posts a month. No clip or image generation.
+- **Starter, $29 a month:** 1 brand, 1 seat, 3 connected social accounts, 2 episodes, 20 AI clips, 150 AI generations and 30 X posts a month. No AI images.
 - **Pro, $79 a month:** 1 brand, 2 seats, 10 connected social accounts, 8 episodes, 120 clips, 600 AI generations and 100 X posts a month, plus AI images, Flows and bulk actions.
 - **Agency, $199 a month:** 1 brand included and more at $49 a month each, 10 seats per brand, unlimited connected social accounts, 500 clips, 2,500 AI generations, 8 episodes per brand and 300 X posts per brand a month.
 
-Trial limits for the 7 days: 1 episode, 50 AI generations, 10 clips (Pro and Agency trials only) and 20 published posts. Flows, bulk actions, team seats and extra brands are locked during a trial.
+Trial limits for the 7 days: 1 episode, 50 AI generations, 10 clips and 20 published posts. AI images work on Pro and Agency trials. Flows, bulk actions, team seats and extra brands are locked during a trial.
 
 ## Status
 

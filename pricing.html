@@ -40,7 +40,7 @@
           "name": "What can I do during the free trial?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The trial is one fixed allowance for all 7 days: 1 episode, 50 AI generations, 10 clips, and 20 published posts. Clips and images work on a Pro or Agency trial. A Starter trial does not generate them. Flows, bulk actions, team seats, and extra brands stay locked until the trial ends and your plan starts. Clips made during a trial carry a small Vidflow watermark and end card, and posts get #vidflow added to the caption. Pro and Agency remove all of it. Starter keeps the end card."
+            "text": "The trial is one fixed allowance for all 7 days: 1 episode, 50 AI generations, 10 clips, and 20 published posts. Clips can come from uploaded files or up to 2 hours of YouTube video. AI images work on a Pro or Agency trial. Flows, bulk actions, team seats, and extra brands stay locked until the trial ends and your plan starts. Clips made during a trial carry a small Vidflow watermark and end card, and posts get #vidflow added to the caption. Pro and Agency remove all of it. Starter keeps the end card."
           }
         },
         {
@@ -72,7 +72,7 @@
           "name": "What counts as an AI generation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AI generations are a shared monthly pool. Transcribing an uploaded file, captions, text posts, titles and descriptions, blog posts, and images each draw from it: 150 a month on Starter, 600 on Pro, and 2,500 on Agency. Clips are counted separately. The usage limits article lists what draws from the pool."
+            "text": "AI generations are a shared monthly pool. Transcribing an uploaded file, captions, text posts, titles and descriptions, blog posts, and images each draw from it: 150 a month on Starter, 600 on Pro, and 2,500 on Agency. An image made with the premium OpenAI model uses 5. Clips are counted separately, one for each clip. The usage limits article lists what draws from the pool."
           }
         },
         {
@@ -80,7 +80,7 @@
           "name": "Which platforms can I publish to?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Facebook, Instagram, TikTok, YouTube, and X are live. Instagram needs a Business or Creator account and connects with or without a Facebook Page. LinkedIn is in beta for personal profiles. X posts count against a monthly allowance: 30 on Starter, 100 on Pro, and 300 per brand on Agency."
+            "text": "Facebook, Instagram, TikTok, YouTube, and X are live. Instagram needs a Business or Creator account and connects with or without a Facebook Page. LinkedIn is in beta for personal profiles. X posts count against a monthly allowance: 30 on Starter, 100 on Pro, and 300 per brand on Agency. Of those, 10, 30, and 60 can carry a link."
           }
         },
         {
@@ -88,7 +88,7 @@
           "name": "Can I paste a YouTube link?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if the video has captions. If it has none, upload the video file."
+            "text": "Yes, if the video has captions. If it has none, upload the video file. Making clips from a YouTube link uses your monthly hours: 2 on Starter, 5 on Pro, and 5 per brand on Agency. Uploaded files do not use any."
           }
         },
         {
@@ -621,7 +621,7 @@
     <main id="main">
       <section class="pricing-intro">
         <h1 class="page-title">Pricing</h1>
-        <p class="subtitle">Every plan starts with a 7 day free trial. $0 today with a card on file, an email before the trial ends, and you can cancel anytime. AI clips start on Pro.</p>
+        <p class="subtitle">Every plan starts with a 7 day free trial. $0 today with a card on file, an email before the trial ends, and you can cancel anytime.</p>
       </section>
 
       <section class="section-tight">
@@ -632,8 +632,8 @@
             <p class="plan-price">$29<span> a month</span></p>
           </div>
           <div class="plan-body">
-            <p>One brand, one seat, and three connected social accounts. Scheduling and publishing, client approval links, AI captions, text posts, titles and descriptions, blog posts, and brand voice matching are all included.</p>
-            <p class="plan-limit">2 episodes, 150 AI generations, and 30 X posts a month. Clip and image generation start on Pro.</p>
+            <p>One brand, one seat, and three connected social accounts. 20 AI clips a month, scheduling and publishing, client approval links, AI captions, text posts, titles and descriptions, blog posts, and brand voice matching are all included.</p>
+            <p class="plan-limit">2 episodes, 150 AI generations, and 30 X posts a month. Clips end with a small Vidflow card. AI images start on Pro.</p>
           </div>
           <div class="plan-cta"><a class="btn btn-primary" href="https://app.vidflow.io/signup?plan=starter" aria-label="Try Starter free for 7 days">Try Starter free</a></div>
         </article>
@@ -643,7 +643,7 @@
             <p class="plan-price">$79<span> a month</span></p>
           </div>
           <div class="plan-body">
-            <p>One brand, two seats, and ten connected accounts. Everything in Starter, plus clip generation with 120 clips and 8 episodes a month, AI image generation including thumbnails, automated flows, and bulk tools.</p>
+            <p>One brand, two seats, and ten connected accounts. Everything in Starter, with 120 clips and 8 episodes a month, plus AI image generation including thumbnails, automated flows, and bulk tools.</p>
             <p class="plan-limit">600 AI generations a month. 100 X posts a month.</p>
           </div>
           <div class="plan-cta"><a class="btn btn-primary" href="https://app.vidflow.io/signup?plan=pro" aria-label="Try Pro free for 7 days">Try Pro free</a></div>
@@ -715,10 +715,22 @@
               <td data-label="Agency">2,500</td>
             </tr>
             <tr>
-              <th scope="row">Clip generation</th>
-              <td data-label="Starter">Not included</td>
-              <td data-label="Pro">120 clips a month</td>
-              <td data-label="Agency">500 clips a month</td>
+              <th scope="row">AI clips</th>
+              <td data-label="Starter">20 a month</td>
+              <td data-label="Pro">120 a month</td>
+              <td data-label="Agency">500 a month</td>
+            </tr>
+            <tr>
+              <th scope="row">Clips made from YouTube links</th>
+              <td data-label="Starter">2 hours of video a month</td>
+              <td data-label="Pro">5 hours of video a month</td>
+              <td data-label="Agency">5 hours of video a month per brand</td>
+            </tr>
+            <tr>
+              <th scope="row">Clips made from uploaded files</th>
+              <td data-label="Starter">No hour limit</td>
+              <td data-label="Pro">No hour limit</td>
+              <td data-label="Agency">No hour limit</td>
             </tr>
             <tr>
               <th scope="row">AI image generation</th>
@@ -749,6 +761,12 @@
               <td data-label="Starter">30</td>
               <td data-label="Pro">100</td>
               <td data-label="Agency">300 per brand</td>
+            </tr>
+            <tr>
+              <th scope="row">X posts with a link, inside that total</th>
+              <td data-label="Starter">10</td>
+              <td data-label="Pro">30</td>
+              <td data-label="Agency">60 per brand</td>
             </tr>
             <tr>
               <th scope="row">Client approval links</th>
@@ -785,7 +803,7 @@
           <div class="faq">
             <details class="faq-item">
               <summary>What can I do during the free trial?</summary>
-              <div class="faq-body">The trial is one fixed allowance for all 7 days: 1 episode, 50 AI generations, 10 clips, and 20 published posts. Clips and images work on a Pro or Agency trial. A Starter trial does not generate them. Flows, bulk actions, team seats, and extra brands stay locked until the trial ends and your plan starts. Clips made during a trial carry a small Vidflow watermark and end card, and posts get #vidflow added to the caption. Pro and Agency remove all of it. Starter keeps the end card.</div>
+              <div class="faq-body">The trial is one fixed allowance for all 7 days: 1 episode, 50 AI generations, 10 clips, and 20 published posts. Clips can come from uploaded files or up to 2 hours of YouTube video. AI images work on a Pro or Agency trial. Flows, bulk actions, team seats, and extra brands stay locked until the trial ends and your plan starts. Clips made during a trial carry a small Vidflow watermark and end card, and posts get #vidflow added to the caption. Pro and Agency remove all of it. Starter keeps the end card.</div>
             </details>
             <details class="faq-item">
               <summary>What happens when my trial ends?</summary>
@@ -801,15 +819,15 @@
             </details>
             <details class="faq-item">
               <summary>What counts as an AI generation?</summary>
-              <div class="faq-body">AI generations are a shared monthly pool. Transcribing an uploaded file, captions, text posts, titles and descriptions, blog posts, and images each draw from it: 150 a month on Starter, 600 on Pro, and 2,500 on Agency. Clips are counted separately. The <a href="/help/usage-limits/">usage limits article</a> lists what draws from the pool.</div>
+              <div class="faq-body">AI generations are a shared monthly pool. Transcribing an uploaded file, captions, text posts, titles and descriptions, blog posts, and images each draw from it: 150 a month on Starter, 600 on Pro, and 2,500 on Agency. An image made with the premium OpenAI model uses 5. Clips are counted separately, one for each clip. The <a href="/help/usage-limits/">usage limits article</a> lists what draws from the pool.</div>
             </details>
             <details class="faq-item">
               <summary>Which platforms can I publish to?</summary>
-              <div class="faq-body">Facebook, Instagram, TikTok, YouTube, and X are live. Instagram needs a Business or Creator account and connects with or without a Facebook Page. LinkedIn is in beta for personal profiles. X posts count against a monthly allowance: 30 on Starter, 100 on Pro, and 300 per brand on Agency.</div>
+              <div class="faq-body">Facebook, Instagram, TikTok, YouTube, and X are live. Instagram needs a Business or Creator account and connects with or without a Facebook Page. LinkedIn is in beta for personal profiles. X posts count against a monthly allowance: 30 on Starter, 100 on Pro, and 300 per brand on Agency. Of those, 10, 30, and 60 can carry a link.</div>
             </details>
             <details class="faq-item">
               <summary>Can I paste a YouTube link?</summary>
-              <div class="faq-body">Yes, if the video has captions. If it has none, upload the video file.</div>
+              <div class="faq-body">Yes, if the video has captions. If it has none, upload the video file. Making clips from a YouTube link uses your monthly hours: 2 on Starter, 5 on Pro, and 5 per brand on Agency. Uploaded files do not use any.</div>
             </details>
             <details class="faq-item">
               <summary>Do my clients need accounts?</summary>
